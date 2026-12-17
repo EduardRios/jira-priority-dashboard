@@ -2,7 +2,7 @@
 
 A Chrome extension that puts your open Jira tickets in one short list, ordered by what needs attention first.
 
-![The extension showing four sample tickets ordered by priority](docs/popup.png)
+![The extension listing sample tickets by priority, and filtering them by status](docs/popup.png)
 
 ## Why I built it
 
