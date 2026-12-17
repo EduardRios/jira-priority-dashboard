@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Jira Priority Dashboard",
+  "version": "1.1",
+  "description": "Shows your open Jira tickets ordered by priority and due date",
+  "permissions": ["storage"],
+  "optional_host_permissions": ["https://*.atlassian.net/*"],
+  "action": { "default_popup": "popup.html" },
+  "options_ui": { "page": "options.html", "open_in_tab": true }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Jira Priority Dashboard settings</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="settings">
+    <h3>Connect your Jira account</h3>
+    <form id="form">
+      <label>Jira address
+        <input id="url" type="url" placeholder="https://your-team.atlassian.net" required />
+      </label>
+      <label>Email
+        <input id="email" type="email" required />
+      </label>
+      <label>API token
+        <input id="token" type="password" autocomplete="off" required />
+      </label>
+      <button type="submit">Save</button>
+    </form>
+    <p id="message" role="status"></p>
+    <p>
+      Create a token in your
+      <a href="https://id.atlassian.com/manage-profile/security/api-tokens" target="_blank">Atlassian account</a>.
+      It is stored only in this browser and sent only to your Jira site.
+    </p>
+    <script src="options.js"></script>
+  </body>
+</html>

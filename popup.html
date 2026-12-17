@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Jira Tickets</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header-container">
+      <div class="title-row">
+        <h3>My Jira Tickets</h3>
+        <button id="settingsBtn" class="link-btn">Settings</button>
+      </div>
+      <div class="controls">
+        <div class="status-multi-select">
+          <button id="statusBtn">Statuses</button>
+          <div id="statusOptions" class="status-options hidden"></div>
+        </div>
+        <select id="sortSelect" aria-label="Sort tickets by">
+          <option value="priority DESC, duedate ASC">Priority</option>
+          <option value="duedate ASC, priority DESC">Due Date</option>
+          <option value="created DESC">Newest</option>
+        </select>
+        <button id="sortBtn">Sort</button>
+      </div>
+    </div>
+    <p id="message" role="status"></p>
+    <div id="tickets"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
